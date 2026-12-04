@@ -1,0 +1,6 @@
+# Everything needed to run the tests of all featured projects.
+# For a CPU-only machine, install PyTorch first:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+-r projects/01_medvision_diagnosis/requirements.txt
+-r projects/02_scene_classification/requirements.txt
+-r projects/03_hinglish_sentiment/requirements.txt
